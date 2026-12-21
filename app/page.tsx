@@ -1,7 +1,8 @@
-export default function Home() {
+import LineLogin from "./components/LineLogin/page"
+export default function Main(){
   return (
     <>
-      <h1>Hello World</h1>
+        <LineLogin></LineLogin>
     </>
   )
-}
+  };
