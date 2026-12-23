@@ -1,9 +1,7 @@
 import Link from "next/link"
-import Navbar from "@/components/Navbar"
 export default function SelectRole() {
     return (
         <>
-            <Navbar></Navbar>
             <div className="flex flex-col items-center bg-[#ffffff] px-4 pb-10 min-h-screen">
                 <p className="text-center text-2xl text-red-950 mt-2">ยินดีต้อนรับ</p>
                 <div className="flex items-center justify-center my-6">
