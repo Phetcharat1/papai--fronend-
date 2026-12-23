@@ -23,7 +23,7 @@ export default function LineLogin() {
 
                 <div className="flex flex-row p-5 my-2 bg-red-900 mx-5 rounded-full justify-center items-center cursor-pointer hover:bg-red-800 hover:shadow-lg">
                     <img src="/line-icon.png" alt="line-icon" width={30} height={30} />
-                    <Link href="" className="text-white">เข้าสู่ระบบด้วย LINE</Link>
+                    <Link href="/SelectRole" className="text-white">เข้าสู่ระบบด้วย LINE</Link>
                 </div>
 
                 <div className="mt-auto mb-12 flex flex-col items-center">
