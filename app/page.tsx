@@ -1,4 +1,4 @@
-import LineLogin from "./LineLogin/page"
+import LineLogin from "./linelogin/page"
 export default function Main(){
   return (
     <>
