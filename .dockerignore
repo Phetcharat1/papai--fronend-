@@ -1,0 +1,13 @@
+.git
+.github
+.env
+.env.*
+node_modules
+.next
+dist
+tmp
+*.log
+Dockerfile
+docker-compose*.yml
+AI-DEPLOY-INSTRUCTIONS.md
+AI-DEPLOY-PROMPT.md
