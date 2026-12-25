@@ -1,0 +1,19 @@
+{
+  "servers": {
+    "csmsu-pg-p67-papai": {
+      "type": "http",
+      "url": "https://pgmcp.csmsu.net/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:csmsu-pg-p67-papai-token}"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "csmsu-pg-p67-papai-token",
+      "description": "Bearer token for the CSMSU Papai MCP server",
+      "password": true
+    }
+  ]
+}
